@@ -1,0 +1,127 @@
+/* Global Styles */
+html {
+    scroll-behavior: smooth;
+}
+
+.App {
+    min-height: 100vh;
+}
+
+/* Container utility class */
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+/* Section spacing and borders */
+section {
+    scroll-margin-top: 100px;
+    position: relative;
+}
+
+/* Beautiful section dividers */
+section:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80%;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, rgba(46, 74, 156, 0.4), transparent);
+    border-radius: 1px;
+}
+
+/* Decorative section borders with ornamental elements */
+.section-border-top {
+    border-top: 3px solid transparent;
+    border-image: linear-gradient(90deg, transparent, #2E4A9C, transparent) 1;
+    padding-top: 2rem;
+    position: relative;
+}
+
+.section-border-top::before {
+    content: '◆';
+    position: absolute;
+    top: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #2E4A9C;
+    background: white;
+    padding: 0 1rem;
+    font-size: 1.2rem;
+}
+
+.section-border-bottom {
+    border-bottom: 3px solid transparent;
+    border-image: linear-gradient(90deg, transparent, #2E4A9C, transparent) 1;
+    padding-bottom: 2rem;
+    position: relative;
+}
+
+.section-border-bottom::after {
+    content: '◆';
+    position: absolute;
+    bottom: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #2E4A9C;
+    background: white;
+    padding: 0 1rem;
+    font-size: 1.2rem;
+}
+
+/* Enhanced section headers with decorative elements */
+.section-header {
+    position: relative;
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.section-header::before,
+.section-header::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    width: 60px;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #2E4A9C);
+}
+
+.section-header::before {
+    left: -80px;
+}
+
+.section-header::after {
+    right: -80px;
+    background: linear-gradient(90deg, #2E4A9C, transparent);
+}
+
+/* Decorative corner elements for cards */
+.decorative-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.decorative-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 30px;
+    height: 30px;
+    background: linear-gradient(135deg, #2E4A9C, transparent);
+    border-radius: 0 0 15px 0;
+}
+
+.decorative-card::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 30px;
+    height: 30px;
+    background: linear-gradient(315deg, #2E4A9C, transparent);
+    border-radius: 15px 0 0 0;
+}
